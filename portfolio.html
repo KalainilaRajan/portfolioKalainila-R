@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio of Kalainila R., Computer Technology student and aspiring AI/ML professional." />
+    <title>Kalainila R. | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Kalainila R. home">Portfolio<span>.</span></a>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Kalainila <span>R.</span></h1>
+          <p class="hero-role">Computer Technology Student</p>
+          <p class="accent-text">Aspiring AI / ML Professional</p>
+          <p class="hero-description">Interested in Artificial Intelligence, Machine Learning, Deep Learning, and Natural Language Processing. I enjoy applying technology to solve real-world challenges.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View My Projects <span>→</span></a>
+            <a class="button secondary" href="kalainila-resume.pdf" download>Download Resume ↓</a>
+          </div>
+        </div>
+        <div class="hero-panel reveal" aria-label="Profile highlights">
+          <div class="profile-mark">KR</div>
+          <div class="highlight"><strong>Python</strong><span>Data analysis &amp; AI projects</span></div>
+          <div class="highlight"><strong>NLP</strong><span>Text processing &amp; semantic search</span></div>
+          <div class="highlight"><strong>2027</strong><span>Expected graduation</span></div>
+        </div>
+      </section>
+
+      <section id="about" class="section about-section">
+        <div class="section-heading reveal"><p class="eyebrow">01 / About</p><h2>About Me</h2><p>Curious, analytical, and focused on practical work.</p></div>
+        <div class="about-grid reveal">
+          <p>I am a Computer Technology student with a strong interest in Artificial Intelligence, Machine Learning, Deep Learning, and Natural Language Processing. Proficient in Python and data analysis, I have practical experience developing AI-based projects and foundational knowledge of SQL. I am passionate about continuous learning and applying intelligent technologies to solve real-world challenges.</p>
+          <div class="education-brief"><span>Education</span><strong>B.Sc. Computer Technology</strong><p>KG College of Arts and Science</p><p>2024–2027 · CGPA: 8.6</p></div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="section-heading reveal"><p class="eyebrow">02 / Skills</p><h2>Technical Skills</h2><p>Technologies and tools I work with.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><h3>Languages</h3><p>Python · Java · SQL</p></article>
+          <article class="skill-card reveal"><h3>AI / ML</h3><p>Machine Learning · Deep Learning · Natural Language Processing</p></article>
+          <article class="skill-card reveal"><h3>Libraries</h3><p>Scikit-learn · Pandas · NumPy · Matplotlib · TensorFlow</p></article>
+          <article class="skill-card reveal"><h3>Tools</h3><p>Jupyter Notebook · VS Code · Eclipse</p></article>
+          <article class="skill-card reveal"><h3>Strengths</h3><p>Problem-solving · Analytical thinking · Collaboration · Adaptability</p></article>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section">
+        <div class="section-heading reveal"><p class="eyebrow">03 / Projects</p><h2>Selected Projects</h2><p>Applications built around useful data, language, and recommendation experiences.</p></div>
+        <div class="projects-grid">
+          <article class="project-card feature reveal">
+            <div class="project-number">01</div><div class="project-icon">✦</div>
+            <p class="project-type">NLP / Machine Learning</p><h3>Movie Recommendation System</h3>
+            <p>Content-based recommendation system built with the TMDB 5000 Movies dataset. It recommends movies similar to a selected title by processing metadata including genres, keywords, cast, and crew.</p>
+            <div class="tags"><span>Python</span><span>TMDB 5000</span><span>Cosine Similarity</span></div>
+            <details><summary>View techniques used</summary><ul><li>Data preprocessing and feature extraction from movie metadata</li><li>Text vectorization and cosine similarity</li><li>Content-based filtering and similarity-based ranking</li></ul></details>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-number">02</div><div class="project-icon">⌁</div>
+            <p class="project-type">NLP / Classification</p><h3>Spam Email Classifier</h3>
+            <p>Machine learning-based email classifier using Python and Naive Bayes to classify messages as spam or legitimate. NLP processing extracts meaningful features from email content for reliable classification.</p>
+            <div class="tags"><span>Python</span><span>Naive Bayes</span><span>TF-IDF</span></div>
+            <details><summary>View techniques used</summary><ul><li>Text preprocessing, tokenization, and stop-word removal</li><li>TF-IDF vectorization and feature extraction</li><li>Naive Bayes classification and model evaluation</li></ul></details>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-number">03</div><div class="project-icon">▣</div>
+            <p class="project-type">Generative AI</p><h3>Multiple PDF Chatbot</h3>
+            <p>AI-powered chatbot that lets users ask questions and retrieve relevant information from multiple PDF documents. Built a document-retrieval and question-answering pipeline with LangChain, FAISS, and Hugging Face embeddings.</p>
+            <div class="tags"><span>LangChain</span><span>FAISS</span><span>Hugging Face</span></div>
+            <details><summary>View techniques used</summary><ul><li>PDF text extraction and text chunking</li><li>Hugging Face embeddings and vector similarity search</li><li>FAISS vector database and retrieval-augmented question answering</li><li>LangChain integration for processing, retrieval, and answers</li></ul></details>
+          </article>
+          <article class="project-card scanner reveal">
+            <div class="project-number">04</div><div class="project-icon">✓</div>
+            <p class="project-type">NLP / Resume Analysis</p><h3>AI-Powered Resume Scanner</h3>
+            <p>Resume and job-description matching tool that identifies relevant skills, qualifications, and experience, then gives a relevance score for clearer screening.</p>
+            <div class="tags"><span>TF-IDF</span><span>Keyword Extraction</span><span>Text Classification</span></div>
+            <details><summary>View NLP techniques used</summary><ul><li>Text preprocessing, tokenization, and stop-word removal</li><li>TF-IDF feature extraction to identify important terms</li><li>Cosine similarity for resume-to-job-description matching</li><li>Skill extraction and relevance-based text classification</li></ul></details>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section experience-section">
+        <div class="section-heading reveal"><p class="eyebrow">04 / Experience</p><h2>Internship Experience</h2><p>Hands-on work with data preparation, machine learning, and model evaluation.</p></div>
+        <article class="experience-card reveal"><div><p class="date">24 Apr 2026 – 31 May 2026</p><h3>AI/ML Intern</h3><p class="company">Privacy Weave</p></div><ul><li>Applied machine learning and data analysis techniques to real-world datasets using Python.</li><li>Performed data preprocessing, feature engineering, feature selection, and model building.</li><li>Implemented supervised-learning and classification algorithms, evaluating model performance with Scikit-learn.</li></ul></article>
+      </section>
+
+      <section class="section achievements">
+        <div class="section-heading reveal"><p class="eyebrow">05 / Achievements</p><h2>Achievements</h2></div>
+        <div class="achievement-grid"><article class="achievement reveal"><span>01</span><h3>2nd Runner-Up</h3><p>Python Blitz 8-Hour Hackathon</p><small>Recognized for developing an AI-Powered Resume Scanner in a time-bound team hackathon.</small></article><article class="achievement reveal"><span>02</span><h3>Finalist</h3><p>TNWISE 2025 - Women in Science &amp; Engineering</p><small>Advanced to the finals of the Women in Science and Engineering event.</small></article></div>
+      </section>
+
+      <section id="contact" class="contact-section reveal">
+        <p class="eyebrow">06 / Contact</p><h2>Let’s connect.</h2><p>I’m open to opportunities where I can learn, contribute, and grow in AI and machine learning.</p>
+      <div class="contact-links">
+  <a href="mailto:kalainilarajan@gmail.com" class="contact-card">
+    <span class="contact-label">Email</span>
+    <strong>kalainilarajan@gmail.com</strong>
+    <b>↗</b>
+  </a>
+
+  <a href="https://www.linkedin.com/in/kalainila-rajan-801760320" target="_blank" rel="noopener noreferrer" class="contact-card">
+    <span class="contact-label">Connect professionally</span>
+    <strong>LinkedIn</strong>
+    <b>↗</b>
+  </a>
+
+  <a href="https://github.com/KalainilaRajan" target="_blank" rel="noopener noreferrer" class="contact-card">
+    <span class="contact-label">View my work</span>
+    <strong>GitHub</strong>
+    <b>↗</b>
+  </a>
+</div>
+      </section>
+    </main>
+    <footer>
+  <a class="brand" href="#home">Portfolio</a>
+  <p>© 2026 Kalainila R. · All rights reserved.</p>
+</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
